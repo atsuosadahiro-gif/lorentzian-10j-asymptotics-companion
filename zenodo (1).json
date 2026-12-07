@@ -1,0 +1,28 @@
+{
+  "title": "Algebraic verification companion to Global equal-weight asymptotics of normalized Lorentzian 10j integrals",
+  "creators": [
+    {
+      "name": "Sadahiro, Atsuo"
+    }
+  ],
+  "description": "<p>Finite exact algebraic checks for Appendix D of Atsuo Sadahiro, <i>Global equal-weight asymptotics of normalized Lorentzian 10j integrals</i> (Hexagon 2612.00603v2, 7 December 2026). First companion release v1.0.0. Reproduces 136122 finite checks, including the 24 balanced sign-pattern polynomial identities via 50 two-root forests. No claim of machine verification of the full analytic theorem, numerical QE exponents, independent expert peer review or established priority. Generative AI was extensively used in research, drafting and computational checks.</p>",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "Lorentzian 10j integrals",
+    "asymptotics",
+    "stationary configurations",
+    "exact algebraic verification",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://hexagonmath.org/2612.00603v2",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint",
+      "scheme": "url"
+    }
+  ]
+}
