@@ -13,3 +13,5 @@ These checks do not establish the complete analytic theorem, compute numerical q
 Software license: MIT (see LICENSE). The preprint is separate, CC BY 4.0.
 
 Archive SHA-256: `daa8634517798ed41bde082d89a9f2e02a50386889dd8823223a3913a9b04db7`
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24962893.svg)](https://doi.org/10.5281/zenodo.24962893)
